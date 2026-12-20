@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="workbench-template" content="warm-paper">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Support — Grid Pair</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #f7f3eb;
+      --surface: #fffdf8;
+      --ink: #352b24;
+      --muted: #5f5144;
+      --line: #e5d8c7;
+      --accent: #8b4e2b;
+      --accent-soft: #f4e8d8;
+      --focus: #8b4e2b;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); font-size: 1rem; line-height: 1.7; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+    .shell { width: min(100% - 2rem, 48rem); margin: 0 auto; padding: 2.25rem 0 3rem; }
+    .topline { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+    .wordmark { display: inline-flex; align-items: center; gap: .65rem; color: var(--ink); font-size: .9rem; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+    .mark { display: grid; width: 2rem; height: 2rem; place-items: center; border-radius: .65rem; background: var(--accent); color: #fff; font-size: .9rem; }
+    nav a { font-size: .9rem; font-weight: 650; }
+    main { overflow: hidden; border: 1px solid var(--line); border-radius: .2rem; background: var(--surface); box-shadow: 0 1rem 2.5rem rgb(62 44 26 / .06); }
+    .hero { padding: clamp(1.5rem, 6vw, 3.25rem); background: linear-gradient(135deg, var(--accent-soft), var(--surface) 74%); border-bottom: 1px solid var(--line); }
+    .eyebrow { margin: 0 0 .75rem; color: var(--accent); font-size: .76rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 14ch; margin: 0; font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.08; letter-spacing: -.04em; }
+    .lede { max-width: 58ch; margin: 1rem 0 0; color: var(--muted); font-size: 1.08rem; }
+    .content { padding: .5rem clamp(1.5rem, 6vw, 3.25rem) 2.25rem; }
+    section { padding: 1.45rem 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { margin: 0 0 .5rem; font-size: 1.15rem; line-height: 1.35; letter-spacing: -.01em; }
+    p, li { max-width: 68ch; color: var(--muted); }
+    p { margin: .35rem 0 0; }
+    ul { margin: .65rem 0 0; padding-left: 1.25rem; }
+    li + li { margin-top: .4rem; }
+    .contact-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: .9rem; background: var(--accent-soft); }
+    .contact-card p { margin: 0; color: var(--ink); font-weight: 650; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.8rem; padding: .65rem 1rem; border-radius: .65rem; background: var(--accent); color: #fff; font-weight: 750; text-decoration: none; }
+    .button:focus-visible { outline-color: var(--focus); }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem .25rem 0; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 34rem) { .shell { width: min(100% - 1rem, 48rem); padding-top: 1rem; } main { border-radius: .9rem; } .topline { margin: 0 .25rem 1rem; } .contact-card { align-items: flex-start; flex-direction: column; } }
+    @media (prefers-color-scheme: dark) {
+      :root { --page: #211d19; --surface: #302a24; --ink: #f8f0e5; --muted: #d5c8b9; --line: #51463b; --accent: #e2b98e; --accent-soft: #49382d; --focus: #f0c99d; }
+      .mark, .button { color: #10231f; }
+      main { box-shadow: 0 1.25rem 3.5rem rgb(0 0 0 / .22); }
+    }
+    @media print { :root { color-scheme: light; } body { background: #fff; } .shell { width: 100%; padding: 0; } main { box-shadow: none; } nav, .button { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="topline">
+      <a class="wordmark" href="team-support.html" aria-label="Grid Pair support home"><span class="mark" aria-hidden="true">S</span><span>Grid Pair</span></a>
+      <nav aria-label="Related pages"><a href="privacy-policy.html">Privacy Policy</a></nav>
+    </div>
+    <main>
+      <header class="hero">
+        <p class="eyebrow">Help &amp; support</p>
+        <h1>How can we help?</h1>
+        <p class="lede">Support information for Grid Pair.</p>
+      </header>
+      <div class="content">
+        <section aria-labelledby="about">
+          <h2 id="about">About this app</h2>
+          <p>Grid Pair is a shortwave listening logbook. Compare your own notes with a public beacon schedule and check the approximate path between grid centers. Scheduled times cannot confirm reception. Do not use the estimates for navigation.</p>
+        </section>
+        <section aria-labelledby="using">
+          <h2 id="using">Getting started</h2>
+          <p>Choose New session, enter a name and your Maidenhead grid, then choose Log reception. Select your frequency and enter the start time in UTC and the duration in seconds. Compare the calls with your notes, select the best match and check the path before saving. To correct an existing record, open it and choose Revise entry.</p>
+        </section>
+        <section aria-labelledby="troubleshooting">
+          <h2 id="troubleshooting">Troubleshooting</h2>
+          <p>Two candidates can appear when a signal spans a change of station. Check the overlap in seconds and your clock before selecting a call. If a grid is rejected, check that its first letters are A to R, followed by two digits and optionally two letters from A to X.</p>
+          <p>The public iCloud schedule updates automatically when due. If the connection fails, keep using the last usable or built-in schedule. An update applies to new lookups. An existing entry keeps its saved version. Your logs stay on this device and do not sync. Use Export preview to check a session before sharing. Use Delete entry or Delete session to remove local records.</p>
+          <p>To stop an advertiser’s website from opening automatically, go to iOS Settings, open Grid Pair and turn off Auto-open ads on launch.</p>
+        </section>
+        <section aria-labelledby="contact">
+          <h2 id="contact">Contact support</h2>
+          <p>Send a message to Florence Harmon. Include the app version, device model, iOS version, and the steps that led to the issue.</p>
+          <div class="contact-card">
+            <p>florence.harmon39@163.com</p>
+            <a class="button" href="mailto:florence.harmon39@163.com">Email support</a>
+          </div>
+          <p>Please do not send passwords, verification codes, payment details, or other private information that is not needed to explain the issue.</p>
+        </section>
+      </div>
+    </main>
+    <footer><span>Grid Pair · Support</span><a href="privacy-policy.html">Read the Privacy Policy</a></footer>
+  </div>
+</body>
+</html>
