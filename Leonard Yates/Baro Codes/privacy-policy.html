@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="workbench-template" content="docs-guide">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Baro Codes</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #f4f7fa;
+      --surface: #ffffff;
+      --ink: #1c2b3a;
+      --muted: #4b5d6f;
+      --line: #d7e0e8;
+      --accent: #176b87;
+      --accent-soft: #e4f2f6;
+      --focus: #b45309;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); font-size: 1rem; line-height: 1.7; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+    .shell { width: min(100% - 2rem, 48rem); margin: 0 auto; padding: 2.25rem 0 3rem; }
+    .topline { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+    .wordmark { display: inline-flex; align-items: center; gap: .65rem; color: var(--ink); font-size: .9rem; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+    .mark { display: grid; width: 2rem; height: 2rem; place-items: center; border-radius: .65rem; background: var(--accent); color: #fff; font-size: .9rem; }
+    nav a { font-size: .9rem; font-weight: 650; }
+    main { overflow: hidden; border: 1px solid var(--line); border-radius: 1.25rem; background: var(--surface); box-shadow: 0 1.25rem 3.5rem rgb(22 42 53 / .07); }
+    .hero { padding: clamp(1.5rem, 6vw, 3.25rem); background: linear-gradient(135deg, var(--accent-soft), var(--surface) 74%); border-bottom: 1px solid var(--line); }
+    .eyebrow { margin: 0 0 .75rem; color: var(--accent); font-size: .76rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 14ch; margin: 0; font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.08; letter-spacing: -.04em; }
+    .lede { max-width: 58ch; margin: 1rem 0 0; color: var(--muted); font-size: 1.08rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; margin-top: 1.5rem; color: var(--muted); font-size: .9rem; }
+    .meta strong { color: var(--ink); }
+    .content { padding: .5rem clamp(1.5rem, 6vw, 3.25rem) 2.25rem; }
+    section { padding: 1.45rem 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { margin: 0 0 .5rem; font-size: 1.15rem; line-height: 1.35; letter-spacing: -.01em; }
+    p { max-width: 68ch; margin: .35rem 0 0; color: var(--muted); }
+    .contact { display: inline-block; margin-top: .5rem; font-weight: 700; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem .25rem 0; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 34rem) { .shell { width: min(100% - 1rem, 48rem); padding-top: 1rem; } main { border-radius: .9rem; } .topline { margin: 0 .25rem 1rem; } }
+    @media (prefers-color-scheme: dark) {
+      :root { --page: #111b24; --surface: #192733; --ink: #edf4f8; --muted: #bdcbd5; --line: #354957; --accent: #72c7df; --accent-soft: #1f3a48; --focus: #ffc184; }
+      .mark { color: #10231f; }
+      main { box-shadow: 0 1.25rem 3.5rem rgb(0 0 0 / .22); }
+    }
+    @media print { :root { color-scheme: light; } body { background: #fff; } .shell { width: 100%; padding: 0; } main { box-shadow: none; } nav { display: none; } }
+
+    .doc-shell { display: grid; width: min(100% - 2rem, 72rem); grid-template-columns: 12rem minmax(0, 48rem); align-items: start; gap: 0 2rem; }
+    .doc-shell > .topline, .doc-footer { grid-column: 1 / -1; }
+    .contents { position: sticky; top: 1.25rem; grid-column: 1; grid-row: 2; padding: 1rem 0; }
+    .contents p { margin: 0 0 .6rem; color: var(--ink); font-size: .82rem; font-weight: 750; }
+    .contents a { display: block; padding: .35rem 0 .35rem .7rem; border-left: 2px solid var(--line); font-size: .9rem; text-decoration: none; }
+    .contents a:hover { border-color: var(--accent); }
+    .doc-shell main { grid-column: 2; grid-row: 2; }
+    .doc-footer { grid-row: 3; }
+    @media (max-width: 52rem) { .doc-shell { width: min(100% - 1rem, 48rem); grid-template-columns: minmax(0, 1fr); } .doc-shell > .topline, .doc-shell main, .contents, .doc-footer { grid-column: 1; } .contents { position: static; grid-row: 2; display: flex; flex-wrap: wrap; gap: .35rem .8rem; padding: 0 0 1rem; } .contents p { flex-basis: 100%; } .contents a { display: inline-block; border-left: 0; border-bottom: 2px solid var(--line); padding: .25rem 0; } .doc-shell main { grid-row: 3; } .doc-footer { grid-row: 4; } }
+  </style>
+</head>
+<body>
+  <div class="shell doc-shell">
+    <div class="topline">
+      <a class="wordmark" href="privacy-policy.html" aria-label="Baro Codes privacy and support home"><span class="mark" aria-hidden="true">P</span><span>Baro Codes</span></a>
+      <nav aria-label="Related pages"><a href="team-support.html">Support</a></nav>
+    </div>
+
+    <aside class="contents" aria-label="On this page"><p>On this page</p><a href="#information">Information</a><a href="#use">Use</a><a href="#sharing">Sharing</a><a href="#storage">Storage &amp; deletion</a><a href="#choices">Your choices</a><a href="#contact">Contact</a></aside>
+    <main>
+      <header class="hero">
+        <p class="eyebrow">Privacy &amp; data</p>
+        <h1>Privacy Policy</h1>
+        <p class="lede">A clear explanation of what information Baro Codes handles and what happens to it.</p>
+        <div class="meta">
+          <span><strong>Developer</strong> Leonard Yates</span>
+          <span><strong>Updated</strong> <time>2026-12-21</time></span>
+        </div>
+      </header>
+      <div class="content">
+        <section aria-labelledby="information">
+          <h2 id="information">Information this app handles</h2>
+          <p>You enter a UTC time and station pressure readings by hand. A ticket can include the measured change, a shape code and the reference used to choose it. Baro Codes does not need your location, contacts, camera or microphone.</p>
+        </section>
+        <section aria-labelledby="use">
+          <h2 id="use">How information is used</h2>
+          <p>The app calculates the three-hour interval and pressure change, filters the shape key and saves tickets for you to review. It automatically requests shared shape examples and their revision from Apple's public iCloud database. A separate public record supplies a launch switch and link. Neither request includes your tickets.</p>
+        </section>
+        <section aria-labelledby="sharing">
+          <h2 id="sharing">Sharing and connected services</h2>
+          <p>Apple processes network requests to iCloud. If automatic opening is enabled, Baro Codes may automatically open an advertiser’s website in your browser at launch. That site receives normal web request details such as your IP address and has its own privacy practices. Baro Codes does not send it your observations. If you share a CSV, the destination you choose receives the exported information.</p>
+        </section>
+        <section aria-labelledby="storage">
+          <h2 id="storage">Storage, retention, and deletion</h2>
+          <p>Drafts, saved tickets and cached reference data are kept on the device. Open a saved entry, choose Delete ticket and confirm to remove it. Deleting the app removes its local data. The app attempts to remove the temporary CSV when the share sheet closes. Copies already shared or backed up must be managed separately.</p>
+        </section>
+        <section aria-labelledby="choices">
+          <h2 id="choices">Your choices</h2>
+          <p>Turn off Auto-open ads on launch in iOS Settings for Baro Codes to prevent automatic browser opening. Use the built-in or cached guide when offline. You can keep a draft, delete it or choose whether to share a confirmed ticket.</p>
+        </section>
+        <section aria-labelledby="children">
+          <h2 id="children">Children’s privacy</h2>
+          <p>Baro Codes is intended for weather observers and does not ask for a child's name, age or contact details. A parent or guardian can use the contact below to raise a concern.</p>
+        </section>
+        <section aria-labelledby="changes">
+          <h2 id="changes">Changes to this policy</h2>
+          <p>We will update this page and its date if the way Baro Codes handles tickets, reference downloads or external links changes.</p>
+        </section>
+        <section aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <p>For questions about this policy or the app’s privacy practices, contact Leonard Yates.</p>
+          <a class="contact" href="mailto:leonard.yates10@gmail.com">leonard.yates10@gmail.com</a>
+        </section>
+      </div>
+    </main>
+    <footer class="doc-footer"><span>Baro Codes · Privacy information</span><a href="team-support.html">Get support</a></footer>
+  </div>
+</body>
+</html>
