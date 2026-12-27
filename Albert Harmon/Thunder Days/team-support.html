@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="workbench-template" content="civic-clear">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Support — Thunder Days</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #f3f5f7;
+      --surface: #ffffff;
+      --ink: #17212b;
+      --muted: #415364;
+      --line: #cdd6dd;
+      --accent: #004b87;
+      --accent-soft: #e7f0f7;
+      --focus: #d4351c;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); font-size: 1rem; line-height: 1.7; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+    .shell { width: min(100% - 2rem, 48rem); margin: 0 auto; padding: 2.25rem 0 3rem; }
+    .topline { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+    .wordmark { display: inline-flex; align-items: center; gap: .65rem; color: var(--ink); font-size: .9rem; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+    .mark { display: grid; width: 2rem; height: 2rem; place-items: center; border-radius: .65rem; background: var(--accent); color: #fff; font-size: .9rem; }
+    nav a { font-size: .9rem; font-weight: 650; }
+    main { overflow: hidden; border: 1px solid var(--line); border-radius: .15rem; background: var(--surface); box-shadow: none; }
+    .hero { padding: clamp(1.5rem, 6vw, 3.25rem); background: var(--surface); border-bottom: 3px solid var(--accent); }
+    .eyebrow { margin: 0 0 .75rem; color: var(--accent); font-size: .76rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 14ch; margin: 0; font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.08; letter-spacing: -.04em; }
+    .lede { max-width: 58ch; margin: 1rem 0 0; color: var(--muted); font-size: 1.08rem; }
+    .content { padding: .5rem clamp(1.5rem, 6vw, 3.25rem) 2.25rem; }
+    section { padding: 1.45rem 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { margin: 0 0 .5rem; font-size: 1.15rem; line-height: 1.35; letter-spacing: -.01em; }
+    p, li { max-width: 68ch; color: var(--muted); }
+    p { margin: .35rem 0 0; }
+    ul { margin: .65rem 0 0; padding-left: 1.25rem; }
+    li + li { margin-top: .4rem; }
+    .contact-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: .9rem; background: var(--accent-soft); }
+    .contact-card p { margin: 0; color: var(--ink); font-weight: 650; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.8rem; padding: .65rem 1rem; border-radius: .65rem; background: var(--accent); color: #fff; font-weight: 750; text-decoration: none; }
+    .button:focus-visible { outline-color: var(--focus); }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem .25rem 0; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 34rem) { .shell { width: min(100% - 1rem, 48rem); padding-top: 1rem; } main { border-radius: .9rem; } .topline { margin: 0 .25rem 1rem; } .contact-card { align-items: flex-start; flex-direction: column; } }
+    @media (prefers-color-scheme: dark) {
+      :root { --page: #111820; --surface: #1b2833; --ink: #f4f7f9; --muted: #c8d2d9; --line: #3a4a56; --accent: #8ec6f0; --accent-soft: #243f54; --focus: #ffb08b; }
+      .mark, .button { color: #10231f; }
+      main { box-shadow: 0 1.25rem 3.5rem rgb(0 0 0 / .22); }
+    }
+    @media print { :root { color-scheme: light; } body { background: #fff; } .shell { width: 100%; padding: 0; } main { box-shadow: none; } nav, .button { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="topline">
+      <a class="wordmark" href="team-support.html" aria-label="Thunder Days support home"><span class="mark" aria-hidden="true">S</span><span>Thunder Days</span></a>
+      <nav aria-label="Related pages"><a href="privacy-policy.html">Privacy Policy</a></nav>
+    </div>
+    <main>
+      <header class="hero">
+        <p class="eyebrow">Help &amp; support</p>
+        <h1>How can we help?</h1>
+        <p class="lede">Support information for Thunder Days.</p>
+      </header>
+      <div class="content">
+        <section aria-labelledby="about">
+          <h2 id="about">About this app</h2>
+          <p>Count days when you heard thunder at one observation point. Keep each time from a paper card and see how unchecked dates affect the monthly total.</p>
+        </section>
+        <section aria-labelledby="using">
+          <h2 id="using">Getting started</h2>
+          <p>Open Months, choose the year and month on the paper card and tap Open month. Tap a day, set the hour and minute, then tap Add time. Use Quiet run only for dates confirmed to have no thunder. Open dates shows gaps. Day range compares your possible total with Las Vegas historical figures. It is not a forecast. A public iCloud reference is read automatically. Your cards are not synchronized. If Second entry is available, copy the month again without looking at the first card. Compare the dates and choose which entry to keep for each difference. Decisions stay on this device. Deleting the month also removes the undo copy and decision history.</p>
+        </section>
+        <section aria-labelledby="troubleshooting">
+          <h2 id="troubleshooting">Troubleshooting</h2>
+          <p>Check the selected month first. A duplicate minute is rejected and a second time on the same date does not raise the day count. A quiet run skips recorded dates. Use Undo last change to reverse the latest edit. For an unavailable reference, check your connection and tap Check again on Day range. If the card cannot be read, keep the app installed and contact support with your iOS version and the steps that led to the message. Omit private records. To stop automatic website opening, go to Settings → Apps → Thunder Days and turn off Auto-open ads on launch. Your cards remain available.</p>
+        </section>
+        <section aria-labelledby="contact">
+          <h2 id="contact">Contact support</h2>
+          <p>Send a message to Albert Harmon. Include the app version, device model, iOS version, and the steps that led to the issue.</p>
+          <div class="contact-card">
+            <p>albert.harmon22@gmail.com</p>
+            <a class="button" href="mailto:albert.harmon22@gmail.com">Email support</a>
+          </div>
+          <p>Please do not send passwords, verification codes, payment details, or other private information that is not needed to explain the issue.</p>
+        </section>
+      </div>
+    </main>
+    <footer><span>Thunder Days · Support</span><a href="privacy-policy.html">Read the Privacy Policy</a></footer>
+  </div>
+</body>
+</html>
