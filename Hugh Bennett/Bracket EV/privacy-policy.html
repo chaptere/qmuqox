@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="workbench-template" content="warm-paper">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Bracket EV</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #f7f3eb;
+      --surface: #fffdf8;
+      --ink: #352b24;
+      --muted: #5f5144;
+      --line: #e5d8c7;
+      --accent: #8b4e2b;
+      --accent-soft: #f4e8d8;
+      --focus: #8b4e2b;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); font-size: 1rem; line-height: 1.7; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+    .shell { width: min(100% - 2rem, 48rem); margin: 0 auto; padding: 2.25rem 0 3rem; }
+    .topline { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+    .wordmark { display: inline-flex; align-items: center; gap: .65rem; color: var(--ink); font-size: .9rem; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+    .mark { display: grid; width: 2rem; height: 2rem; place-items: center; border-radius: .65rem; background: var(--accent); color: #fff; font-size: .9rem; }
+    nav a { font-size: .9rem; font-weight: 650; }
+    main { overflow: hidden; border: 1px solid var(--line); border-radius: .2rem; background: var(--surface); box-shadow: 0 1rem 2.5rem rgb(62 44 26 / .06); }
+    .hero { padding: clamp(1.5rem, 6vw, 3.25rem); background: linear-gradient(135deg, var(--accent-soft), var(--surface) 74%); border-bottom: 1px solid var(--line); }
+    .eyebrow { margin: 0 0 .75rem; color: var(--accent); font-size: .76rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 14ch; margin: 0; font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.08; letter-spacing: -.04em; }
+    .lede { max-width: 58ch; margin: 1rem 0 0; color: var(--muted); font-size: 1.08rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; margin-top: 1.5rem; color: var(--muted); font-size: .9rem; }
+    .meta strong { color: var(--ink); }
+    .content { padding: .5rem clamp(1.5rem, 6vw, 3.25rem) 2.25rem; }
+    section { padding: 1.45rem 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { margin: 0 0 .5rem; font-size: 1.15rem; line-height: 1.35; letter-spacing: -.01em; }
+    p { max-width: 68ch; margin: .35rem 0 0; color: var(--muted); }
+    .contact { display: inline-block; margin-top: .5rem; font-weight: 700; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem .25rem 0; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 34rem) { .shell { width: min(100% - 1rem, 48rem); padding-top: 1rem; } main { border-radius: .9rem; } .topline { margin: 0 .25rem 1rem; } }
+    @media (prefers-color-scheme: dark) {
+      :root { --page: #211d19; --surface: #302a24; --ink: #f8f0e5; --muted: #d5c8b9; --line: #51463b; --accent: #e2b98e; --accent-soft: #49382d; --focus: #f0c99d; }
+      .mark { color: #10231f; }
+      main { box-shadow: 0 1.25rem 3.5rem rgb(0 0 0 / .22); }
+    }
+    @media print { :root { color-scheme: light; } body { background: #fff; } .shell { width: 100%; padding: 0; } main { box-shadow: none; } nav { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="topline">
+      <a class="wordmark" href="privacy-policy.html" aria-label="Bracket EV privacy and support home"><span class="mark" aria-hidden="true">P</span><span>Bracket EV</span></a>
+      <nav aria-label="Related pages"><a href="team-support.html">Support</a></nav>
+    </div>
+    <main>
+      <header class="hero">
+        <p class="eyebrow">Privacy &amp; data</p>
+        <h1>Privacy Policy</h1>
+        <p class="lede">A clear explanation of what information Bracket EV handles and what happens to it.</p>
+        <div class="meta">
+          <span><strong>Developer</strong> Hugh Bennett</span>
+          <span><strong>Updated</strong> <time>2026-12-29</time></span>
+        </div>
+      </header>
+      <div class="content">
+        <section aria-labelledby="information">
+          <h2 id="information">Information this app handles</h2>
+          <p>Bracket EV uses the scene name, metered shutter time, available shutter speeds, frame counts and exposure spacing you enter. It calculates a shot card with timing differences and gaps. It does not use your camera, read your photo library or require a personal account.</p>
+        </section>
+        <section aria-labelledby="use">
+          <h2 id="use">How information is used</h2>
+          <p>The app uses these values on your iPhone to map exposure targets to the nearest dial speeds and to reopen saved plans. To suggest speeds for new scenes, it automatically reads a public, developer-maintained list from iCloud. Everyone can read that list. Your own settings and scenes are never added to it.</p>
+        </section>
+        <section aria-labelledby="sharing">
+          <h2 id="sharing">Sharing and connected services</h2>
+          <p>The app makes separate read-only requests to iCloud for the shutter list and for launch preferences. We do not collect your scene data, build advertising profiles or track you across apps. At launch, if enabled and a destination is available, the app may automatically open an advertiser’s website. Turn off Auto-open ads on launch in iOS Settings under Bracket EV to prevent this without losing planning tools. Sites you open handle visits under their own policies. The app does not attach your plans to those visits.</p>
+        </section>
+        <section aria-labelledby="storage">
+          <h2 id="storage">Storage, retention, and deletion</h2>
+          <p>Saved versions remain on this iPhone until you delete them. In Scenes, choose Delete beside a version and confirm. The public shutter list may be reused from a local cache for up to seven days. Delete the app to remove its local files, including the cache. Copies you exported are separate and must be removed at their destinations.</p>
+        </section>
+        <section aria-labelledby="choices">
+          <h2 id="choices">Your choices</h2>
+          <p>There is no personal iCloud sync to turn on. You can adjust speeds offline. Share CSV opens the system share sheet. Only send the plan to recipients you choose. If you email support, we use the address and details you provide to answer your request. You may ask us to delete that correspondence.</p>
+        </section>
+        <section aria-labelledby="children">
+          <h2 id="children">Children’s privacy</h2>
+          <p>We do not knowingly collect personal information from children. A parent or guardian can contact us to request removal of information sent in a support email.</p>
+        </section>
+        <section aria-labelledby="changes">
+          <h2 id="changes">Changes to this policy</h2>
+          <p>We will post changes on this page and update the effective date when our practices change.</p>
+        </section>
+        <section aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <p>For questions about this policy or the app’s privacy practices, contact Hugh Bennett.</p>
+          <a class="contact" href="mailto:hugh.bennett73@126.com">hugh.bennett73@126.com</a>
+        </section>
+      </div>
+    </main>
+    <footer><span>Bracket EV · Privacy information</span><a href="team-support.html">Get support</a></footer>
+  </div>
+</body>
+</html>
