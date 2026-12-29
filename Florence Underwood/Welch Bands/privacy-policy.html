@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="workbench-template" content="warm-paper">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Welch Bands</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #f7f3eb;
+      --surface: #fffdf8;
+      --ink: #352b24;
+      --muted: #5f5144;
+      --line: #e5d8c7;
+      --accent: #8b4e2b;
+      --accent-soft: #f4e8d8;
+      --focus: #8b4e2b;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); font-size: 1rem; line-height: 1.7; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+    .shell { width: min(100% - 2rem, 48rem); margin: 0 auto; padding: 2.25rem 0 3rem; }
+    .topline { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+    .wordmark { display: inline-flex; align-items: center; gap: .65rem; color: var(--ink); font-size: .9rem; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+    .mark { display: grid; width: 2rem; height: 2rem; place-items: center; border-radius: .65rem; background: var(--accent); color: #fff; font-size: .9rem; }
+    nav a { font-size: .9rem; font-weight: 650; }
+    main { overflow: hidden; border: 1px solid var(--line); border-radius: .2rem; background: var(--surface); box-shadow: 0 1rem 2.5rem rgb(62 44 26 / .06); }
+    .hero { padding: clamp(1.5rem, 6vw, 3.25rem); background: linear-gradient(135deg, var(--accent-soft), var(--surface) 74%); border-bottom: 1px solid var(--line); }
+    .eyebrow { margin: 0 0 .75rem; color: var(--accent); font-size: .76rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 14ch; margin: 0; font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.08; letter-spacing: -.04em; }
+    .lede { max-width: 58ch; margin: 1rem 0 0; color: var(--muted); font-size: 1.08rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; margin-top: 1.5rem; color: var(--muted); font-size: .9rem; }
+    .meta strong { color: var(--ink); }
+    .content { padding: .5rem clamp(1.5rem, 6vw, 3.25rem) 2.25rem; }
+    section { padding: 1.45rem 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { margin: 0 0 .5rem; font-size: 1.15rem; line-height: 1.35; letter-spacing: -.01em; }
+    p { max-width: 68ch; margin: .35rem 0 0; color: var(--muted); }
+    .contact { display: inline-block; margin-top: .5rem; font-weight: 700; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem .25rem 0; color: var(--muted); font-size: .85rem; }
+    @media (max-width: 34rem) { .shell { width: min(100% - 1rem, 48rem); padding-top: 1rem; } main { border-radius: .9rem; } .topline { margin: 0 .25rem 1rem; } }
+    @media (prefers-color-scheme: dark) {
+      :root { --page: #211d19; --surface: #302a24; --ink: #f8f0e5; --muted: #d5c8b9; --line: #51463b; --accent: #e2b98e; --accent-soft: #49382d; --focus: #f0c99d; }
+      .mark { color: #10231f; }
+      main { box-shadow: 0 1.25rem 3.5rem rgb(0 0 0 / .22); }
+    }
+    @media print { :root { color-scheme: light; } body { background: #fff; } .shell { width: 100%; padding: 0; } main { box-shadow: none; } nav { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="topline">
+      <a class="wordmark" href="privacy-policy.html" aria-label="Welch Bands privacy and support home"><span class="mark" aria-hidden="true">P</span><span>Welch Bands</span></a>
+      <nav aria-label="Related pages"><a href="team-support.html">Support</a></nav>
+    </div>
+    <main>
+      <header class="hero">
+        <p class="eyebrow">Privacy &amp; data</p>
+        <h1>Privacy Policy</h1>
+        <p class="lede">A clear explanation of what information Welch Bands handles and what happens to it.</p>
+        <div class="meta">
+          <span><strong>Developer</strong> Florence Underwood</span>
+          <span><strong>Updated</strong> <time>2026-12-30</time></span>
+        </div>
+      </header>
+      <div class="content">
+        <section aria-labelledby="information">
+          <h2 id="information">Information this app handles</h2>
+          <p>When you choose Record, Welch Bands uses the microphone to capture a short clip. A saved pair contains both recordings, the date, sample rates, frequency boundaries and your choices about which windows to exclude. The developer does not collect these recordings or their analysis and does not track you.</p>
+        </section>
+        <section aria-labelledby="use">
+          <h2 id="use">How information is used</h2>
+          <p>The app analyzes the recordings on your phone to compare power in four frequency bands. Skipping a window changes the average. It does not erase that sound from the recording. You can also try two synthetic tones without granting microphone access.</p>
+        </section>
+        <section aria-labelledby="sharing">
+          <h2 id="sharing">Sharing and connected services</h2>
+          <p>The app automatically reads public frequency settings from iCloud for new pairs. Everyone can read those settings. Only the publisher maintains them. This feature does not upload or sync your recordings, selections or results. If the settings cannot be fetched, the app uses a saved or built-in set.</p><p>Share CSV opens the system share sheet. The file contains analysis values and counts, without audio. You choose whether to send it and to whom. If you email support, we use your address and the details you send to respond. Please leave out private recordings.</p><p>When enabled, the app may automatically open an advertiser’s website at launch if it receives a valid link. To prevent this, turn off Auto-open ads on launch in the app’s iOS settings. Recording and comparison still work.</p>
+        </section>
+        <section aria-labelledby="storage">
+          <h2 id="storage">Storage, retention, and deletion</h2>
+          <p>Saved pairs remain on your phone until you delete them. In Tapes, choose Delete beside a pair and confirm. Each saved copy is separate. Deleting the app removes its local files and cached settings. Copies you exported or sent elsewhere must be removed separately. Contact us to request deletion of a support email.</p>
+        </section>
+        <section aria-labelledby="choices">
+          <h2 id="choices">Your choices</h2>
+          <p>You can deny microphone access, use the practice tones, discard a new take or cancel sharing. To change the microphone permission, open Settings, then Privacy &amp; Security, then Microphone.</p>
+        </section>
+        <section aria-labelledby="children">
+          <h2 id="children">Children’s privacy</h2>
+          <p>We do not knowingly collect personal information from children. Please contact us if a child has sent personal information to support so we can remove it.</p>
+        </section>
+        <section aria-labelledby="changes">
+          <h2 id="changes">Changes to this policy</h2>
+          <p>We will post changes on this page and update the effective date.</p>
+        </section>
+        <section aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <p>For questions about this policy or the app’s privacy practices, contact Florence Underwood.</p>
+          <a class="contact" href="mailto:florence.underwood35@outlook.com">florence.underwood35@outlook.com</a>
+        </section>
+      </div>
+    </main>
+    <footer><span>Welch Bands · Privacy information</span><a href="team-support.html">Get support</a></footer>
+  </div>
+</body>
+</html>
